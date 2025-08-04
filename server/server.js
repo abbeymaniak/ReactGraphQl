@@ -48,8 +48,9 @@ const resolvers = {
                 age: args.age,
                 isMarried: args.isMarried
             };
+            console.log(newUser);
             users.push(newUser);
-            return newUser;
+            // return newUser;
         }
     }
 };
